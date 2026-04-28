@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Iframe Demo - Map & External Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .main {
+            display: flex;
+            height: calc(100vh - 70px);
+        }
+
+        iframe {
+            width: 50%;
+            height: 100%;
+            border: none;
+        }
+
+        .left {
+            border-right: 3px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Embedding Map and External Webpage using IFrame</h1>
+    </header>
+
+    <div class="main">
+        
+        <!-- Left Frame: Google Map -->
+        <iframe class="left"
+            src="https://www.google.com/maps?q=Nagpur,India&output=embed"
+            title="Google Map">
+        </iframe>
+
+        <!-- Right Frame: External Website -->
+        <iframe
+            src="https://example.com"
+            title="External Website">
+        </iframe>
+
+    </div>
+
+</body>
+</html>
